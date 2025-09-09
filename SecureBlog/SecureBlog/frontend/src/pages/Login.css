@@ -1,0 +1,92 @@
+/* Page background */
+body {
+  background-color: #f0f4f8; /* light gray-blue */
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Container for login/register forms */
+.register-container, .login-container {
+  width: 400px;
+  margin: 80px auto;
+  padding: 30px 25px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  background: #ffffff; /* white box */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.register-container:hover, .login-container:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+.register-container h2, .login-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #1f2937; /* dark gray */
+  font-size: 1.8rem;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #1f2937; /* dark text so it's visible */
+}
+
+/* Input fields */
+input {
+  width: 100%;
+  padding: 12px 10px;
+  margin: 10px 0 20px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  box-sizing: border-box;
+  background-color: #f9f9f9;
+  color: #1f2937; /* dark text for typing */
+}
+
+/* Placeholder text */
+input::placeholder {
+  color: #9ca3af; /* soft gray placeholder */
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #007bff;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+/* Error messages */
+.error {
+  color: #e74c3c;
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* Links */
+a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

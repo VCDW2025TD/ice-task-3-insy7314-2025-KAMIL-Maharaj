@@ -1,0 +1,21 @@
+.dashboard-container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #f0f4f8; /* light blue-gray background */
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  color: #333; /* dark text */
+  text-align: center;
+}
+
+.dashboard-container h2 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #007bff; /* blue heading */
+}
+
+.dashboard-container p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
